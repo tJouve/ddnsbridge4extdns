@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.5] - 2026-12-11
+
+### Security
+- Upgrade the Go build/test toolchain to 1.27.5 and update `golang.org/x` dependencies to address reported vulnerabilities.
+
 ## [0.2.4] - 2026-12-10
 
 ### Fixed
@@ -63,6 +68,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Kubernetes secrets for sensitive data
 - Input validation and sanitization
 
-[Unreleased]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.2.4...HEAD
+[Unreleased]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.2.5...HEAD
+[0.2.5]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.2.3...v0.2.4
 [0.1.0]: https://github.com/tJouve/ddnsbridge4extdns/releases/tag/v0.1.0
