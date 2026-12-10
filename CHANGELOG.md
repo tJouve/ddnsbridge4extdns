@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.4] - 2026-12-10
+
+### Fixed
+- Normalize generated A/AAAA DNSEndpoint DNS names by removing the trailing dot while preserving RFC2136 input handling, targets, and TTLs.
+
 ## [0.2.3] - 2027-09-23
 - Changed `TSIG_FILE` format from YAML (`TSIGs:` list) to raw BIND `tsig-keygen` key blocks:
   `key "name" { algorithm hmac-shaXXX; secret "base64"; };`
@@ -58,5 +63,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Kubernetes secrets for sensitive data
 - Input validation and sanitization
 
-[Unreleased]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.2.4...HEAD
+[0.2.4]: https://github.com/tJouve/ddnsbridge4extdns/compare/v0.2.3...v0.2.4
 [0.1.0]: https://github.com/tJouve/ddnsbridge4extdns/releases/tag/v0.1.0

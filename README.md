@@ -233,7 +233,7 @@ metadata:
     ddns-zone: <zone-name>
 spec:
   endpoints:
-  - dnsName: <fqdn>
+  - dnsName: router.example.com  # no trailing dot
     recordType: A  # or AAAA
     recordTTL: 300
     targets:
@@ -241,6 +241,12 @@ spec:
 ```
 
 ExternalDNS will automatically pick up these resources and create/update/delete the corresponding DNS records in your configured DNS provider.
+
+### DNS Name Normalization
+
+Generated A/AAAA endpoints use `spec.endpoints[].dnsName` without a trailing dot (for example, `router.example.com`). RFC2136 requests still accept normal fully qualified DNS names with a trailing dot; normalization applies only to the generated DNSEndpoint field and does not change the input update, IP targets, TTL, metadata, TSIG validation, or delete behavior.
+
+After deploying the fixed binary, existing bridge-managed endpoints with trailing dots normalize on the next incoming create/update request for that endpoint—not on restart or a background loop. Already-canonical endpoints with identical labels and spec remain no-ops.
 
 ## Building from Source
 

@@ -108,7 +108,7 @@ func (c *Client) createOrUpdateEndpoint(ctx context.Context, client net.Addr, ts
 			"spec": map[string]interface{}{
 				"endpoints": []interface{}{
 					map[string]interface{}{
-						"dnsName":    upd.Name,
+						"dnsName":    strings.TrimSuffix(upd.Name, "."),
 						"recordType": recordType,
 						"recordTTL":  int64(upd.TTL),
 						"targets": []interface{}{
